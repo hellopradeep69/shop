@@ -1,10 +1,11 @@
 html {
     background-color: lightgray;
+    padding: 30px;
 }
 
 hr {
     align-items: center;
-    margin: 50px;
+    margin: 30px;
 }
 
 h1 {
